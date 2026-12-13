@@ -13,14 +13,14 @@ A complete, structured repository of **C programming internship assignments, ste
 
 ```text
 BeeSkilled_C_Internship/
-├── Week-01/
-│   ├── hello_world.c                            
-│   ├── sum_of_two.c                             
-│   ├── even_odd.c                           
-│   ├── fibonacci.c                             
-│   ├── calculator_using_switch.c                
+├── week1/
+│   ├── hello_world.c                          
+│   ├── sum_of_two.c                      
+│   ├── even_odd.c                          
+│   ├── fibonacci.c                           
+│   ├── calculator_using_switch.c              
 │   └── BeeSkilled C Programming Internship.docx 
-├── Week-02/                                 
-├── Week-03/                                    
-├── Week-04/                           
+├── week2/                                      
+├── week3/                                    
+├── week4/                                    
 └── README.md
